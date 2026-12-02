@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">下班咯</string>
+    <string name="channel_reminder">到站提醒</string>
+    <string name="channel_foreground">后台监控</string>
+</resources>

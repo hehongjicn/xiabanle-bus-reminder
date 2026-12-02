@@ -1,0 +1,46 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- PyInstaller ----
+build/
+dist/
+*.manifest
+
+# ---- Gradle / Android ----
+.gradle/
+.kotlin/
+android/local.properties
+local.properties
+安卓版/local.properties
+安卓版/app/build/
+安卓版/build/
+*.apk
+!安卓版/gradle/wrapper/*.jar
+
+# ---- 运行时与用户配置 ----
+config.json
+run.log
+*.log
+
+# ---- IDE ----
+.idea/
+.vscode/
+*.iml
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+
+# ---- 发布过程文件（不入库，保留在本机）----
+发布/
+主题预览/_*.html
+主题预览/_*.py
+图标候选/
+安卓版/图标设计/
+安卓版/预览/
+主题预览/*.png
+web/*.bak_*
