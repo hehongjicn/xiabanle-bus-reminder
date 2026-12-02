@@ -216,9 +216,18 @@ A：到站时间为公交数据接口给出的**估算值**，受路况、调度
 
 ### GitHub Releases（备用入口）
 
-**https://github.com/hehongjicn/xiabanle-bus-reminder**
+- **仓库**：https://github.com/hehongjicn/xiabanle-bus-reminder
+- **最新版下载**：https://github.com/hehongjicn/xiabanle-bus-reminder/releases/tag/v1.5
 
-源码与安装包发布在仓库的 Release 页面（标签 `v1.5`），附件包含 `下班咯_电脑版_v1.5.exe` 与 `下班咯_v1.2.apk`，文件指纹与上表一致。
+源码与安装包均已发布。Release 页面附件：
+
+| 附件（页面显示名） | 直链 | 说明 |
+| --- | --- | --- |
+| `下班咯_电脑版_v1.5.exe` | [下载](https://github.com/hehongjicn/xiabanle-bus-reminder/releases/download/v1.5/_._v1.5.exe) | 电脑版 v1.5，12,543,996 B |
+| `下班咯_v1.2.apk` | [下载](https://github.com/hehongjicn/xiabanle-bus-reminder/releases/download/v1.5/_v1.2.apk) | 安卓版 v1.2，10,563,095 B |
+
+> 说明：GitHub 的附件上传接口不保留中文文件名，故实际文件名显示为 `_._v1.5.exe` / `_v1.2.apk`，
+> 中文名已写入附件的 label 字段，文件字节与微盘版本完全一致（SHA256 见上表）。
 
 ---
 
