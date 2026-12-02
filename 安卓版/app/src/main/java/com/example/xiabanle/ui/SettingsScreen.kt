@@ -302,10 +302,18 @@ fun SettingsScreen(vm: AppViewModel, onBack: () -> Unit) {
 
                 item {
                     Text(
-                        "数据来自车来了实时接口 · 提醒仅在设定时段内触发，同一辆车每天只提醒一次",
+                        "数据来源与声明",
+                        color = Cyan,
+                        fontSize = 11.sp,
+                        fontWeight = FontWeight.Bold,
+                        modifier = Modifier.padding(start = 4.dp, top = 12.dp),
+                    )
+                    Text(
+                        "实时公交数据来自「车来了」公开接口，到站时间为估算值，仅供参考，版权归数据提供方所有。本软件仅供个人非商业使用，请遵守相关服务条款。提醒仅在设定时段内触发，同一辆车每天只提醒一次。",
                         color = TextMuted,
                         fontSize = 10.sp,
-                        modifier = Modifier.padding(horizontal = 4.dp, vertical = 12.dp),
+                        lineHeight = 16.sp,
+                        modifier = Modifier.padding(horizontal = 4.dp, vertical = 6.dp),
                     )
                 }
             }
